@@ -1,0 +1,195 @@
+/*
+  ==============================================
+  Estilos Gerais (Reset e Configurações Base)
+  ==============================================
+*/
+
+/* Reset Básico para melhor consistência entre navegadores */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que padding e borda não aumentem a largura total */
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* Fonte legível */
+    line-height: 1.6; /* Espaçamento entre linhas para melhor leitura */
+    background-color: #F8F8F0; /* Fundo suave, quase branco com um toque de creme/natureza */
+    color: #333; /* Cor do texto principal */
+}
+
+/*
+  ==============================================
+  Cores e Tipografia
+  ==============================================
+*/
+
+/* Variáveis de Cores (Opcional, mas útil para organização) */
+:root {
+    --cor-verde-principal: #4CAF50;    /* Verde vibrante para elementos principais (botões, links) */
+    --cor-verde-escuro: #38761D;      /* Verde escuro para títulos e destaques */
+    --cor-terra: #8B4513;             /* Marrom para rodapé ou separadores */
+    --cor-fundo-claro: #F8F8F0;
+}
+
+h1, h2, h3 {
+    font-family: 'Georgia', serif; /* Fonte diferente para cabeçalhos para destaque */
+    color: var(--cor-verde-escuro);
+    margin-bottom: 0.5em;
+    margin-top: 1em;
+}
+
+a {
+    color: var(--cor-verde-principal);
+    text-decoration: none; /* Remove sublinhado dos links */
+}
+
+a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+    color: var(--cor-verde-escuro);
+}
+
+/*
+  ==============================================
+  Estrutura do Layout (Header, Main, Footer)
+  ==============================================
+*/
+
+/* Container principal para centralizar o conteúdo */
+.container {
+    max-width: 1200px;
+    margin: 0 auto; /* Centraliza o container */
+    padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--cor-verde-principal);
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+header h1 {
+    color: white; /* Garante que o título no header seja branco */
+    margin: 0;
+}
+
+/* Navegação */
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s; /* Transição suave na cor de fundo */
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2); /* Fundo claro ao passar o mouse */
+    text-decoration: none;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-terra);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 40px;
+}
+
+
+/*
+  ==============================================
+  Componentes Específicos (Exemplo: Cartão de Planta)
+  ==============================================
+*/
+
+/* Layout flexível para uma seção de "produtos" ou "plantas" */
+.grid-horta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.cartao-planta {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px; /* Largura fixa para os cartões */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.cartao-planta img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: var(--cor-verde-escuro);
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: #6AA84F; /* Um verde mais claro ao passar o mouse */
+    text-decoration: none;
+}
+
+/* CSS para o Campo de Pesquisa */
+.search-container {
+    padding: 10px 0;
+    text-align: center;
+    background-color: #f0f0f0; /* Um fundo claro para destacar */
+    border-bottom: 2px solid #ddd;
+}
+
+.search-container form {
+    display: inline-block;
+}
+
+.search-container input[type=text] {
+    padding: 10px;
+    border: 2px solid #4CAF50; /* Borda verde */
+    border-radius: 5px 0 0 5px; /* Cantos arredondados na esquerda */
+    font-size: 16px;
+    width: 300px; /* Largura do campo */
+}
+
+.search-container button {
+    padding: 10px 15px;
+    background: #4CAF50; /* Cor de fundo verde */
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0; /* Cantos arredondados na direita */
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.search-container button:hover {
+    background-color: #38703C; /* Verde mais escuro ao passar o mouse */
+}
